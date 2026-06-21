@@ -12,18 +12,10 @@ because you didn't write it: a structured second-opinion pass catches more.
 
 ## Demo
 
-<!--
-  TODO: record a short (8-15s) GIF and drop it here. Suggested flow to capture:
-    1. open a repo with changes on a branch
-    2. <leader>cr  → codediff opens, float fills with Claude's review of file 1
-    3. <leader>cn  → advance; float updates for file 2
-    4. <leader>cm  → mark a file approved
-    5. <leader>cR  → render the report
-  Replace the line below with:  ![demo](docs/demo.gif)
-  (GitHub auto-plays GIFs inline. Keep it under ~5 MB.)
--->
+![demo](docs/demo.gif)
 
-_Demo GIF coming soon._
+_Press `<leader>cr` → codediff opens, the float fills with Claude's review of
+the first changed file, you mark it, and render a report._
 
 ## Requirements
 
